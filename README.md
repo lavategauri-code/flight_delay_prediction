@@ -4,11 +4,13 @@ This project predicts whether a US flight will arrive 15 or more minutes late us
 Results
 Trained on January and February 2024, tested on March 2024 (flights from the 20 busiest US airports, 845,151 flights total).
 
-Model	                               ROC-AUC	PR-AUC	F1
-Baseline: always say delayed           0.500	0.220	0.361
-Baseline: average delay rate by hour   0.597	0.272	0.374
-Logistic regression	                   0.729	0.454	0.478
-HistGradientBoosting	               0.777	0.572	0.535
+```
+Model                                  ROC-AUC  PR-AUC  F1
+Baseline: always say delayed           0.500    0.220   0.361
+Baseline: average delay rate by hour   0.597    0.272   0.374
+Logistic regression                    0.729    0.454   0.478
+HistGradientBoosting                   0.777    0.572   0.535
+```
 
 Which features helped (HistGradientBoosting, ROC-AUC):
 Features used	                        ROC-AUC
